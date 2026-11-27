@@ -12,6 +12,8 @@ const PANEL = { width: 640, top: 120, line: 36, bottom: 80 };
 const LIFE_SIZE = 24;
 const LIFE_GAP = 10;
 
+// Revised: added LIFE_GAP constant for consistent spacing.
+
 function cachedLabel(prefix) {
   let value = -1;
   let text = '';
